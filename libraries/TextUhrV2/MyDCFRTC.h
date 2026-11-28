@@ -2,7 +2,8 @@
  * @author  phi@freimann.eu + gemini
  * @date    2026_11_22
  * @license GPL (www.gnu.org/licenses/gpl-3.0.de.html)
- * Encapsulates DCF77 reception and DS3231 RTC (via RTClib) using three states:
+ * Encapsulates DCF77 reception and DS3231 RTC (Real Time Clock via RTClib)
+ * using three states:
  * STATE_UNREADY, STATE_RTC_FRESH, STATE_RTC_EXPIRED.
  */
 
@@ -32,7 +33,7 @@
  * Interval in milliseconds to sync the RTC time into Arduino TimeLib.
  * Important because getHour() and getMinute() read from Arduino TimeLib.
  */
-#define SAVE_RTC_TO_ARDUINO_TIME_EVERY_X_MS 300000UL // fife minutes
+#define SAVE_RTC_TO_ARDUINO_TIME_EVERY_X_MS 300000UL // five minutes
 
 #define MIN_YEAR 2026
 
@@ -100,9 +101,9 @@ private:
 
 	/**
 	 * Return current Unix time from the RTC (if initialized and valid),
-	 * otherwise fall back to Arduino TimeLib: now().
+	 * otherwise fall back to internal Arduino Time (TimeLib: now()).
 	 */
-	uint64_t currentUnixTime();
+	uint64_t currentUnixTimeFromRTC();
 
 
 	/**
