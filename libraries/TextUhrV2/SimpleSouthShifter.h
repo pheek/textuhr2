@@ -19,6 +19,10 @@
  * l-bit:   0  1  2  3  4  5  6     7  8  9 10 11 12 13    14 15 16 17 18 19 20
  * p-bit:  22 21 20 19 18 17 16    14 13 12 11 10  9  8     6  5  4  3  2  1  0
  *
+ * Examples:
+ *    Logical Bit 2 corresponds to physical ouput 20 (QD on 3rd chip)
+ *    Logical Bit 9 corresponds to physical ouput 12 (QG on 2nd chip)
+ *    and so on.
  *
  * This class does not contain a remove or clear single bit function.
  * It only contains a
@@ -44,6 +48,8 @@ public:
 
 
 	/**
+	 * constructor:
+	 *
 	 * numRegs  Number of used shift registers. (use eg. 3 if you need 24 Pins)
 	 * pinData  [Data ]-Pin: You set 0 or 1 to this before calling the clock.
 	 * pinSRCLK [Clock]-Pin: registers the data for the next latch.
@@ -87,7 +93,7 @@ public:
 
 	/**
 	 * Clear all Bits: This helper method clears all data
-	 * and write them LOW to all outputs.
+	 * and write them LOW to all outputs. (it calls clearData, then writeData)
 	 */
 	void writeAllZeros();
 
@@ -98,14 +104,14 @@ private:
 
 	// A dynamic use of the number of shift registers
 	// uses a dynamic array size:
-	bool* _logicalData  = NULL;
-	bool* _physicalData = NULL;
-	int   _numLogicalPins ; // 7 * _numRegs (QA on "north" is not used.)
-	int   _numPhysicalPins; // 8 * _numRegs
+	bool* _logicalData     = NULL;
+	bool* _physicalData    = NULL;
+	int   _numLogicalPins        ; // 7 * _numRegs (QA on "north" is not used.)
+	int   _numPhysicalPins       ; // 8 * _numRegs
 
-	unsigned int _pinData ;
-	unsigned int _pinSRCLK;
-	unsigned int _pinRCLK ;
+	unsigned int _pinData        ;
+	unsigned int _pinSRCLK       ;
+	unsigned int _pinRCLK        ;
 
 }; // end class SimpleSouthShifter
 
