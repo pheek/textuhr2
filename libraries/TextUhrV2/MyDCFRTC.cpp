@@ -11,7 +11,7 @@
 MyDCFRTC::MyDCFRTC(int dcfPin) {
 	// Map pin number to interrupt number (typically interrupt 0 on pin 2)
 	_dcf                   = new DCF77(dcfPin, digitalPinToInterrupt(dcfPin));
-	_rtcPresent            = false;
+	_rtcPresent            = false; // RTC = Real Time Clock - chip
 	_state                 = STATE_UNREADY;
 	_dcfTimeValidUntil     = 0;
 	_arduinoTimeValidUntil = 0;
@@ -30,7 +30,7 @@ MyDCFRTC::MyDCFRTC(int dcfPin) {
 }
 
 
-uint64_t MyDCFRTC::currentUnixTime() {
+uint64_t MyDCFRTC::currentUnixTimeFromRTC() {
 	if (_rtcPresent && _dcfTimeValidUntil > 0) {
 		DateTime rtcNow = _rtc.now();
 		if (rtcNow.year() >= MIN_YEAR) {
@@ -60,9 +60,15 @@ void MyDCFRTC::setState(uint64_t nowUnix) {
 	#ifdef DEBUG_METHOD
 	if (_state != prevState) {
 		Serial.print("State -> ");
+<<<<<<< HEAD
 		if      (_state == STATE_UNREADY)   Serial.println("STATE_UNREADY (no time, DCF blinking)");
 		else if (_state == STATE_RTC_FRESH) Serial.println("STATE_RTC_FRESH (time on, ES IST steady)");
 		else                                Serial.println("STATE_RTC_EXPIRED (time on + DCF blinking)");
+=======
+		if      (_state == STATE_UNREADY)   { Serial.println("STATE_UNREADY     (no time, DCF blinking)" );}
+		else if (_state == STATE_RTC_FRESH) { Serial.println("STATE_RTC_FRESH   (time on, ES IST steady)");}
+		else                                { Serial.println("STATE_RTC_EXPIRED (time on + DCF blinking)");}
+>>>>>>> 5ec5a96603bd2cb6b9403af3f83af917da620a26
 	}
 	#endif
 }
@@ -70,11 +76,13 @@ void MyDCFRTC::setState(uint64_t nowUnix) {
 
 void MyDCFRTC::handleCorrectDCFSignalAndSetState(time_t correctDCFTime) {
 	uint64_t dcfUnix = (uint64_t)correctDCFTime;
-	setTime(correctDCFTime); // Sync Arduino TimeLib clock with DCF time
 
+	// Sync DCF to RealtimeClock
 	if (_rtcPresent) {
 		_rtc.adjust(DateTime((uint32_t)dcfUnix));
 	}
+	// Sync DCF to Arduinos internal time:
+	setTime(correctDCFTime);
 
 	_dcfTimeValidUntil     = dcfUnix  + DCF_MAX_VALID_SECS;
 	_arduinoTimeValidUntil = millis() + SAVE_RTC_TO_ARDUINO_TIME_EVERY_X_MS;
@@ -110,8 +118,8 @@ void MyDCFRTC::update() {
 	// 2. Periodically push RTC (DS3231) time to ardunios internal time
 	pushRTC_2_internalArduinoTime();
 	
-	// 3. Re-evaluate state using current Unix time
-	setState(currentUnixTime());
+	// 3. Re-evaluate state using current Unix time from the RTC
+	setState(currentUnixTimeFromRTC());
 }
 
 bool MyDCFRTC::hasValidTime() {

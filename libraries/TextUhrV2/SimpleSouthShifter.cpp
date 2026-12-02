@@ -14,16 +14,19 @@ SimpleSouthShifter::SimpleSouthShifter(int numRegs, int pinData, int pinSRCLK, i
 	_numRegs         = numRegs     ;
 	_numLogicalPins  = 7 * _numRegs;
 	_numPhysicalPins = 8 * _numRegs;
-	_pinData         = pinData     ;
-	_pinSRCLK        = pinSRCLK    ;
-	_pinRCLK         = pinRCLK     ;
-	pinMode(_pinData,  OUTPUT);
-	pinMode(_pinSRCLK, OUTPUT);
-	pinMode(_pinRCLK,  OUTPUT);
+
+	// Pins for the shift registers:
+	_pinData         = pinData  ;
+	_pinSRCLK        = pinSRCLK ;
+	_pinRCLK         = pinRCLK  ;
+	pinMode(_pinData,  OUTPUT)  ;
+	pinMode(_pinSRCLK, OUTPUT)  ;
+	pinMode(_pinRCLK,  OUTPUT)  ;
+	
 	// alloc memory for the bits (bool). "null" if not enough memory.
 	_logicalData  = (bool *) malloc(_numLogicalPins  * (sizeof (bool)));
 	_physicalData = (bool *) malloc(_numPhysicalPins * (sizeof (bool)));
-	clearData();
+	clearData(); // all logical bits to zero
 }
 
 
@@ -59,7 +62,6 @@ void SimpleSouthShifter::writeData() {
 			_physicalData[i] = _logicalData[logicalIndex--];
 		}
 	}
-
 
 	digitalWrite(_pinRCLK, LOW);
 	int val;
