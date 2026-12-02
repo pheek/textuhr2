@@ -60,15 +60,9 @@ void MyDCFRTC::setState(uint64_t nowUnix) {
 	#ifdef DEBUG_METHOD
 	if (_state != prevState) {
 		Serial.print("State -> ");
-<<<<<<< HEAD
-		if      (_state == STATE_UNREADY)   Serial.println("STATE_UNREADY (no time, DCF blinking)");
-		else if (_state == STATE_RTC_FRESH) Serial.println("STATE_RTC_FRESH (time on, ES IST steady)");
-		else                                Serial.println("STATE_RTC_EXPIRED (time on + DCF blinking)");
-=======
 		if      (_state == STATE_UNREADY)   { Serial.println("STATE_UNREADY     (no time, DCF blinking)" );}
 		else if (_state == STATE_RTC_FRESH) { Serial.println("STATE_RTC_FRESH   (time on, ES IST steady)");}
 		else                                { Serial.println("STATE_RTC_EXPIRED (time on + DCF blinking)");}
->>>>>>> 5ec5a96603bd2cb6b9403af3f83af917da620a26
 	}
 	#endif
 }
