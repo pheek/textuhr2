@@ -35,9 +35,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.41742433"
-     inkscape:cx="89.836642"
-     inkscape:cy="-196.44279"
+     inkscape:zoom="1.1806543"
+     inkscape:cx="392.15543"
+     inkscape:cy="211.74699"
      inkscape:document-units="px"
      inkscape:current-layer="layer2"
      showgrid="false"
@@ -75,282 +75,279 @@
        id="rect4226"
        width="701.95404"
        height="420.70401"
-       x="40.74176"
+       x="41.535812"
        y="8.9426813" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16.7524px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.692416;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       x="85.398666"
+       y="222.09697"
+       id="text3418"
+       transform="scale(1.8030655,0.55461103)"><tspan
+         sodipodi:role="line"
+         id="tspan3420"
+         x="85.398666"
+         y="222.09697"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:94.536px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.692416;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ES IST</tspan></text>
     <g
-       id="g2"
-       transform="translate(0,4.8425351)">
+       id="g5"
+       transform="translate(0,-5.7675853)">
       <text
          xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16.7524px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.692416;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         x="85.398666"
-         y="209.9848"
-         id="text3418"
-         transform="scale(1.8030655,0.55461103)"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.0698px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622868;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="130.87642"
+         y="155.58565"
+         id="text3418-0"
+         transform="scale(0.91570143,1.092059)"><tspan
            sodipodi:role="line"
-           id="tspan3420"
-           x="85.398666"
-           y="209.9848"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:94.536px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.692416;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ES IST</tspan></text>
-      <g
-         id="g1">
-        <g
-           id="g22"
-           transform="translate(13.77964,-2.4388013)">
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.0698px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622868;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="115.82825"
-             y="153.38455"
-             id="text3418-0"
-             transform="scale(0.91570141,1.092059)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-2"
-               x="115.82825"
-               y="153.38455"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:34.4544px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622868;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZEHN</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.1268px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.625223;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="219.41763"
-             y="156.58377"
-             id="text3418-2-3"
-             transform="scale(0.93414926,1.0704927)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-3"
-               x="219.41763"
-               y="156.58377"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:35.2985px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.625223;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">VIERTEL</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5368px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.600844;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="365.83221"
-             y="157.28583"
-             id="text3418-2-2"
-             transform="scale(0.93997154,1.063862)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-5"
-               x="365.83221"
-               y="157.28583"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:34.5487px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.600844;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZWANZIG</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.6354px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.646244;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="482.58078"
-             y="179.0941"
-             id="text3418-2-4"
-             transform="scale(1.0612011,0.94232848)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-61"
-               x="482.58078"
-               y="179.0941"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:39.0465px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.646244;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">PUNKT</tspan></text>
-        </g>
-        <g
-           id="g23"
-           transform="translate(10.958631,1.1504289)">
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.3912px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.718809;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="109.71916"
-             y="205.41449"
-             id="text3418-2"
-             transform="scale(0.97732287,1.0232033)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3"
-               x="109.71916"
-               y="205.41449"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:36.5414px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.718809;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">FÜNF</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.0626px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622568;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="210.08665"
-             y="214.07881"
-             id="text3418-2-1"
-             transform="scale(1.0138908,0.98629951)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-1"
-               x="210.08665"
-               y="214.07881"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:36.9583px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622568;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">VOR</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7318px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.60889;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="296.94763"
-             y="221.71957"
-             id="text3418-2-7"
-             transform="scale(1.0544555,0.94835675)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-6"
-               x="296.94763"
-               y="221.71957"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:38.7291px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.60889;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">NACH</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.1982px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.586842;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="421.8027"
-             y="223.15707"
-             id="text3418-2-24"
-             transform="scale(1.0593599,0.94396626)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-7"
-               x="421.8027"
-               y="223.15707"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:39.6713px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.586842;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">HALB</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5788px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.602581;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="541.54523"
-             y="221.55782"
-             id="text3418-2-72"
-             transform="scale(1.0536831,0.94905193)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-74"
-               x="541.54523"
-               y="221.55782"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:38.6553px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.602581;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">EINS</tspan></text>
-        </g>
-        <g
-           id="g1001"
-           transform="translate(0.96802982)">
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.4791px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.515786;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="125.05737"
-             y="245.92596"
-             id="text3418-2-8"
-             transform="scale(0.95056952,1.0520009)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-4"
-               x="125.05737"
-               y="245.92596"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:36.0249px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.515786;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZWEI</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.1324px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.501461;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="220.69691"
-             y="259.10318"
-             id="text3418-2-89"
-             transform="scale(1.0016569,0.99834583)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-72"
-               x="220.69691"
-               y="259.10318"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.95px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.501461;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">DREI</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.886px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.532604;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="306.0896"
-             y="273.12311"
-             id="text3418-2-13"
-             transform="scale(1.0558558,0.94709903)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-46"
-               x="306.0896"
-               y="273.12311"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:39.9894px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.532604;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">VIER</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.0066px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.702925;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="452.32751"
-             y="246.97919"
-             id="text3418-2-6"
-             transform="scale(0.95637669,1.0456131)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-48"
-               x="452.32751"
-               y="246.97919"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:35.7341px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.702925;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">FÜNF</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.272px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.631232;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="504.36987"
-             y="274.81888"
-             id="text3418-2-9"
-             transform="scale(1.0638123,0.94001541)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-0"
-               x="504.36987"
-               y="274.81888"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:38.9831px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.631232;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">SECHS</tspan></text>
-        </g>
-        <g
-           id="g25"
-           transform="translate(9.7400192,9.1795592)">
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.4662px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.804576;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="80.993675"
-             y="394.92416"
-             id="text3418-2-9-0"
-             transform="scale(1.3381794,0.74728395)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-0-6"
-               x="80.993675"
-               y="394.92416"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48.8316px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.804576;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">SIEBEN</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.5034px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.723453;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="268.63324"
-             y="367.51407"
-             id="text3418-2-9-3"
-             transform="scale(1.2536958,0.79764166)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-0-4"
-               x="268.63324"
-               y="367.51407"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:45.9481px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.723453;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ACHT</tspan></text>
-          <text
-             xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.1648px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.626794;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-             x="460.80008"
-             y="336.97308"
-             id="text3418-2-9-31"
-             transform="scale(1.1423035,0.87542411)"><tspan
-               sodipodi:role="line"
-               id="tspan3420-3-0-69"
-               x="460.80008"
-               y="336.97308"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.0712px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.626794;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">NEUN</tspan></text>
-        </g>
-        <text
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.1854px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.710316;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           x="93.753944"
-           y="448.01758"
-           id="text3418-2-9-8"
-           transform="scale(1.2782799,0.7823013)"><tspan
-             sodipodi:role="line"
-             id="tspan3420-3-0-0"
-             x="93.753944"
-             y="448.01758"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48.0972px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.710316;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZEHN</tspan></text>
-        <text
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.8723px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.656041;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           x="252.41302"
-           y="449.69861"
-           id="text3418-2-9-6"
-           transform="scale(1.2823552,0.77981512)"><tspan
-             sodipodi:role="line"
-             id="tspan3420-3-0-1"
-             x="252.41302"
-             y="449.69861"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:48.639px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.656041;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ELF</tspan></text>
-        <text
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.3566px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.882727;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-           x="379.08893"
-           y="429.3775"
-           id="text3418-2-9-00"
-           transform="scale(1.2261853,0.81553743)"><tspan
-             sodipodi:role="line"
-             id="tspan3420-3-0-16"
-             x="379.08893"
-             y="429.3775"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:45.7356px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.882727;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZWÖLF</tspan></text>
-      </g>
+           id="tspan3420-2"
+           x="130.87642"
+           y="155.58565"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:34.4544px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622868;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZEHN</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.1268px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.625223;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="234.16864"
+         y="158.82921"
+         id="text3418-2-3"
+         transform="scale(0.93414928,1.0704927)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-3"
+           x="234.16864"
+           y="158.82921"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:35.2985px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.625223;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">VIERTEL</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5368px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.600844;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="380.49185"
+         y="159.54527"
+         id="text3418-2-2"
+         transform="scale(0.93997154,1.063862)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-5"
+           x="380.49185"
+           y="159.54527"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:34.5487px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.600844;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZWANZIG</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.6354px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.646244;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="495.56573"
+         y="181.64494"
+         id="text3418-2-4"
+         transform="scale(1.0612011,0.94232847)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-61"
+           x="495.56573"
+           y="181.64494"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:39.0465px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.646244;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">PUNKT</tspan></text>
+    </g>
+    <g
+       id="g4"
+       transform="translate(0,-3.3741292)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.3912px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.718809;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="120.93207"
+         y="211.27155"
+         id="text3418-2"
+         transform="scale(0.97732288,1.0232033)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3"
+           x="120.93207"
+           y="211.27155"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:36.5414px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.718809;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">FÜNF</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.0626px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622568;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="220.89514"
+         y="220.15503"
+         id="text3418-2-1"
+         transform="scale(1.0138908,0.98629951)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-1"
+           x="220.89514"
+           y="220.15503"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:36.9583px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622568;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">VOR</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.7318px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.60889;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="307.34033"
+         y="228.03888"
+         id="text3418-2-7"
+         transform="scale(1.0544555,0.94835675)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-6"
+           x="307.34033"
+           y="228.03888"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:38.7291px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.60889;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">NACH</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.1982px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.586842;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="432.14728"
+         y="229.50578"
+         id="text3418-2-24"
+         transform="scale(1.0593599,0.94396626)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-7"
+           x="432.14728"
+           y="229.50578"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:39.6713px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.586842;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">HALB</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5788px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.602581;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="551.94556"
+         y="227.8725"
+         id="text3418-2-72"
+         transform="scale(1.0536831,0.94905194)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-74"
+           x="551.94556"
+           y="227.8725"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:38.6553px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.602581;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">EINS</tspan></text>
+    </g>
+    <g
+       id="g3"
+       transform="translate(0,-1.9530388)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.5927px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.603144;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="107.81514"
+         y="292.96112"
+         id="text3418-2-8"
+         transform="scale(1.111567,0.8996309)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-4"
+           x="107.81514"
+           y="292.96112"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:42.1264px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.603144;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZWEI</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.1873px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.586393;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="221.61279"
+         y="308.65942"
+         id="text3418-2-89"
+         transform="scale(1.171307,0.85374715)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-72"
+           x="221.61279"
+           y="308.65942"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:44.3776px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.586393;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">DREI</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.0685px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622811;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="323.34012"
+         y="325.36081"
+         id="text3418-2-13"
+         transform="scale(1.2346855,0.80992283)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-46"
+           x="323.34012"
+           y="325.36081"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:46.7624px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.622811;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">VIER</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.887px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.821979;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="490.74817"
+         y="294.22562"
+         id="text3418-2-6"
+         transform="scale(1.1183577,0.8941683)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-48"
+           x="490.74817"
+           y="294.22562"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:41.7864px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.821979;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">FÜNF</tspan></text>
+    </g>
+    <g
+       id="g1"
+       transform="translate(0,-1.7774595)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.5226px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.641591;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="111.54454"
+         y="328.09872"
+         id="text3418-2-9"
+         transform="scale(1.0812709,0.92483762)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0"
+           x="111.54454"
+           y="328.09872"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:39.6229px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.641591;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">SECHS</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.7857px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.81778;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="197.55699"
+         y="412.72153"
+         id="text3418-2-9-0"
+         transform="scale(1.3601407,0.73521805)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0-6"
+           x="197.55699"
+           y="412.72153"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:49.633px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.81778;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">SIEBEN</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.7907px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.735326;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="391.07922"
+         y="386.66208"
+         id="text3418-2-9-3"
+         transform="scale(1.2742706,0.78476265)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0-4"
+           x="391.07922"
+           y="386.66208"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:46.7022px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.735326;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ACHT</tspan></text>
+    </g>
+    <g
+       id="g2"
+       transform="translate(0,1.875)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.6246px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.563133;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="118.29487"
+         y="356.15222"
+         id="text3418-2-9-31"
+         transform="scale(1.0262848,0.97438839)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0-69"
+           x="118.29487"
+           y="356.15222"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7982px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.563133;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">NEUN</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.4399px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.638172;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="218.58351"
+         y="398.896"
+         id="text3418-2-9-8"
+         transform="scale(1.1484507,0.87073829)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0-0"
+           x="218.58351"
+           y="398.896"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:43.2121px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.638172;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZEHN</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.2602px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.58941;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="349.49918"
+         y="400.39474"
+         id="text3418-2-9-6"
+         transform="scale(1.1521121,0.8679711)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0-1"
+           x="349.49918"
+           y="400.39474"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:43.6989px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.58941;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ELF</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.1875px;line-height:0%;font-family:Quercus;-inkscape-font-specification:Quercus;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.793072;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         x="457.21582"
+         y="382.29654"
+         id="text3418-2-9-00"
+         transform="scale(1.1016471,0.9077317)"><tspan
+           sodipodi:role="line"
+           id="tspan3420-3-0-16"
+           x="457.21582"
+           y="382.29654"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:41.0905px;line-height:1.25;font-family:Quercus;-inkscape-font-specification:'Quercus Bold';fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.793072;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">ZWÖLF</tspan></text>
     </g>
     <text
        xml:space="preserve"
