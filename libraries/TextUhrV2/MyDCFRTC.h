@@ -55,7 +55,7 @@ public:
 	 *  > get dcf time
 	 *  > if dcf time valid: set to RTC
 	 *  > copy RTC to internal arduino time
-	 *  > re-evaluate the state (UNREADY, FRESH, EXPIRED)
+	 *  > re-evaluate the state (UNREADY, RTC_FRESH, RTC_EXPIRED)
 	 */
 	void update();
 
@@ -65,6 +65,8 @@ public:
 
 
 	// True only in STATE_RTC_FRESH ("ES IST" steadily on, no DCF blinking)
+	// if RTC is not fresh (false) the LED should blink whenever they get a signal,
+	// so I can readjust the place for a better DCF-Signal.
 	bool isRtcFresh();
 
 

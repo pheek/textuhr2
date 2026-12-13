@@ -54,8 +54,8 @@ public:
 	 * pinData  [Data ]-Pin: You set 0 or 1 to this before calling the clock.
 	 * pinSRCLK [Clock]-Pin: registers the data for the next latch.
 	 *                       nothing happens to the pins befor the latch (RCLK)
-	 * pinRCLK  [Latch]-Pin: If this is set to high, all data
-	 *                       will be sent to the outputs.
+	 * pinRCLK  [Latch]-Pin: If this is set to high, the registered bit will be sent to the output
+	 *                       and each bit is shifted by one on the shift registers.
 	 */
 	SimpleSouthShifter(int numRegs, int pinData, int pinSRCLK, int pinRCLK);
 
@@ -71,7 +71,7 @@ public:
 	 * onBit( 7);
 	 * onBit(11);
 	 * onBit(12);
-	 * writeData(); // turns on PIN 7, 11 and 12
+	 * writeData(); // turns on logical PIN 7, 11 and 12 (it never turns on the phsical bit on the north)
 	 */
 	void clearData();
 
@@ -106,8 +106,8 @@ private:
 	// uses a dynamic array size:
 	bool* _logicalData     = NULL;
 	bool* _physicalData    = NULL;
-	int   _numLogicalPins        ; // 7 * _numRegs (QA on "north" is not used.)
-	int   _numPhysicalPins       ; // 8 * _numRegs
+	int   _numLogicalPins        ; // = 7 * _numRegs (QA on "north" is not used.)
+	int   _numPhysicalPins       ; // = 8 * _numRegs
 
 	unsigned int _pinData        ;
 	unsigned int _pinSRCLK       ;
