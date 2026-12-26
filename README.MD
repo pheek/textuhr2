@@ -8,7 +8,16 @@ https://freimann.eu/eliphi/phi/textuhr/
 Die Hauptmängel von ungenauer Zeit, komplett falscher Zeit und nicht
 mehr Erhalten des Signals wurden weitgehend behoben.
 
-Texte
------
-Die Texte sind neu angelegt:
+Text
+----
+Die Texte sind neu ausgerichtet, um die Lesbarkeit zu verbessern:
+
 ![Neue Texte](https://github.com/pheek/textuhr2/blob/master/gehaeuse/texte/texte.png)
+
+Elektronik
+----------
+Ebenso wurde die Elektronik mit einem DS3132 stark verbessert und anstelle des Tiny verwende ich den Arduino Nano:
+
+![Neues Elektronik-Layout](https://github.com/pheek/textuhr2/blob/master/electronics/LochplatinenLayoutV03.png)
+
+
