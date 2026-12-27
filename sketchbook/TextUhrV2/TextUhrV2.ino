@@ -205,7 +205,7 @@ void schalteMinutenLEDs(int min) {
 	else if (imZeitfenster(min, +45)) { ledON(LED_MINUTE_VIERTEL); ledON(LED_VOR );                  }
 	else if (imZeitfenster(min, +50)) { ledON(LED_MINUTE_ZEHN   ); ledON(LED_VOR );                  }
 	else if (imZeitfenster(min, +55)) { ledON(LED_MINUTE_FUENF  ); ledON(LED_VOR );                  }
-	else    /* >=59 && <= 3 */     { ledON(LED_PUNKT         );                                   }
+	else       /* >=59 && <= 3 */     { ledON(LED_PUNKT         );                                   }
 }
 
 /**
