@@ -18,6 +18,6 @@ Elektronik
 ----------
 Ebenso wurde die Elektronik mit einem DS3132 stark verbessert und anstelle des Tiny verwende ich den Arduino Nano:
 
-![Neues Elektronik-Layout](https://github.com/pheek/textuhr2/blob/master/electronics/LochplatinenLayoutV04.png)
+![Neues Elektronik-Layout](https://github.com/pheek/textuhr2/blob/master/electronics/LochplatinenLayoutV05.png)
 
 

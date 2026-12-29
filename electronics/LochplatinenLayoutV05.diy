@@ -458,10 +458,10 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="5.6" y="3.4"/>
-        <point x="5.9" y="3.2"/>
-        <point x="5.7" y="7.5"/>
-        <point x="8.1" y="4.0"/>
+        <point x="6.1" y="3.4"/>
+        <point x="6.1" y="3.5"/>
+        <point x="6.1" y="4.0"/>
+        <point x="6.1" y="4.1"/>
       </controlPoints2>
       <color hex="00ffff"/>
       <pointCount>FOUR</pointCount>
@@ -479,10 +479,10 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="5.6" y="3.3"/>
-        <point x="6.1" y="3.0"/>
-        <point x="5.7" y="7.6"/>
-        <point x="8.1" y="3.8"/>
+        <point x="6.1" y="3.3"/>
+        <point x="6.3" y="3.3"/>
+        <point x="5.7" y="5.9"/>
+        <point x="7.6" y="3.8"/>
       </controlPoints2>
       <color hex="ffff00"/>
       <pointCount>FOUR</pointCount>
@@ -500,10 +500,10 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="5.6" y="3.2"/>
-        <point x="6.1" y="2.8"/>
-        <point x="6.1" y="7.5"/>
-        <point x="7.5" y="3.9"/>
+        <point x="6.2" y="3.2"/>
+        <point x="6.2" y="3.3"/>
+        <point x="6.2" y="3.9"/>
+        <point x="6.2" y="3.9"/>
       </controlPoints2>
       <color hex="996600"/>
       <pointCount>FOUR</pointCount>
@@ -521,10 +521,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.2" y="4.2"/>
-        <point x="6.6" y="4.2"/>
-        <point x="6.3" y="4.6"/>
-        <point x="6.6" y="4.8"/>
+        <point x="4.5" y="4.3"/>
+        <point x="4.1" y="4.3"/>
+        <point x="3.8" y="4.5"/>
+        <point x="3.9" y="4.4"/>
       </controlPoints2>
       <color hex="ff9966"/>
       <pointCount>FOUR</pointCount>
@@ -542,10 +542,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.2" y="3.8"/>
-        <point x="6.7" y="3.8"/>
-        <point x="6.4" y="4.5"/>
-        <point x="6.6" y="4.6"/>
+        <point x="4.5" y="3.9"/>
+        <point x="4.1" y="3.9"/>
+        <point x="4.1" y="4.2"/>
+        <point x="3.9" y="4.2"/>
       </controlPoints2>
       <color hex="990099"/>
       <pointCount>FOUR</pointCount>
@@ -569,7 +569,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.7" y="3.9"/>
+      <point x="6.0" y="3.9"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.CurvedTrace>
       <id>b43f357e-0283-4ceb-b66d-09c1c16f4d8f</id>
@@ -578,10 +578,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.2" y="4.0"/>
-        <point x="6.2" y="3.9"/>
-        <point x="6.5" y="4.1"/>
-        <point x="6.6" y="4.5"/>
+        <point x="4.5" y="4.1"/>
+        <point x="4.1" y="4.1"/>
+        <point x="3.8" y="4.2"/>
+        <point x="3.9" y="4.1"/>
       </controlPoints2>
       <color hex="000000"/>
       <pointCount>FOUR</pointCount>
@@ -605,7 +605,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.7" y="4.1"/>
+      <point x="6.0" y="4.1"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>b6c7b5cd-c738-4017-85f2-eb562abdee34</id>
@@ -620,22 +620,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.7" y="4.0"/>
-    </diylc.connectivity.TraceCut>
-    <diylc.connectivity.TraceCut>
-      <id>e7524114-4a50-4724-81dd-0308d071c9dd</id>
-      <name>Cut32</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.08" unit="in"/>
-      <fillColor hex="ffffff"/>
-      <borderColor hex="ff0000"/>
-      <boardColor hex="f8ebb3"/>
-      <cutBetweenHoles>false</cutBetweenHoles>
-      <orientation>VERTICAL</orientation>
-      <holeSpacing value="0.1" unit="in"/>
-      <point x="7.5" y="4.2"/>
+      <point x="6.0" y="4.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>07666999-543a-486d-ba08-6784dbb684ea</id>
@@ -650,7 +635,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="4.3"/>
+      <point x="5.4" y="4.3"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>6f28d7e8-989c-4a8f-bc6d-b397316e8495</id>
@@ -665,7 +650,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="4.2"/>
+      <point x="5.4" y="4.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>26a44ae3-dabc-428f-b54a-d6274faa1706</id>
@@ -680,7 +665,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="4.1"/>
+      <point x="5.4" y="4.1"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>c87dd261-99c4-449a-9ec7-c2d5a41d9fdb</id>
@@ -695,7 +680,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="4.0"/>
+      <point x="5.4" y="4.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>173fa74a-4a46-4bea-ad5f-3b768f2dbac5</id>
@@ -710,7 +695,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.9"/>
+      <point x="5.4" y="3.9"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>573e7efe-bc7f-482e-913a-54fa1460da26</id>
@@ -725,7 +710,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.8"/>
+      <point x="5.4" y="3.8"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>1e081220-4a24-44d3-8679-b6e1242269f4</id>
@@ -740,7 +725,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.7"/>
+      <point x="5.4" y="3.7"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>61527825-035a-485d-933c-15c2f915acdb</id>
@@ -755,7 +740,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.6"/>
+      <point x="5.4" y="3.6"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>46d707ee-e81c-4f0a-bf53-ef9d9f7f8936</id>
@@ -770,7 +755,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.5"/>
+      <point x="5.4" y="3.5"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>e6206706-a1eb-4f10-a855-78449fd470b8</id>
@@ -785,7 +770,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.4"/>
+      <point x="5.4" y="3.4"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>04c83cf9-06b1-4932-b78a-0185567e6735</id>
@@ -800,7 +785,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.3"/>
+      <point x="5.4" y="3.3"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>b14b8dda-466a-42f0-b0da-5d87de39e7c3</id>
@@ -815,7 +800,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.2"/>
+      <point x="5.4" y="3.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>bed2dedf-84b0-40d8-b577-9a9391b3eee3</id>
@@ -830,7 +815,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.1"/>
+      <point x="5.4" y="3.1"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>b3f103fc-2457-4b6c-a7aa-33f057df4eb6</id>
@@ -845,7 +830,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="3.0"/>
+      <point x="5.4" y="3.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>652a8885-1892-4016-9e50-fc8211ffddec</id>
@@ -860,7 +845,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="2.9"/>
+      <point x="5.4" y="2.9"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>cfca4801-4fdf-49be-8ea1-19aa010b76bf</id>
@@ -875,7 +860,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="2.8"/>
+      <point x="5.4" y="2.8"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.CurvedTrace>
       <id>cea3a763-0589-47a9-9821-be798fd557b7</id>
@@ -968,10 +953,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="4.6" y="2.0"/>
-        <point x="4.6" y="2.1"/>
-        <point x="4.6" y="2.5"/>
-        <point x="4.6" y="2.6"/>
+        <point x="5.0" y="2.0"/>
+        <point x="5.0" y="2.1"/>
+        <point x="5.0" y="2.5"/>
+        <point x="5.0" y="2.6"/>
       </controlPoints2>
       <color hex="000000"/>
       <pointCount>FOUR</pointCount>
@@ -1031,9 +1016,9 @@
         <value>100</value>
       </alphaPercent>
       <points>
-        <point x="5.1" y="2.1"/>
-        <point x="5.1" y="2.2"/>
-        <point x="5.1" y="2.15"/>
+        <point x="4.7" y="2.1"/>
+        <point x="4.7" y="2.2"/>
+        <point x="4.7" y="2.15"/>
       </points>
       <bodyColor hex="ffffff"/>
       <borderColor hex="000000"/>
@@ -1061,7 +1046,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.6"/>
+      <point x="6.0" y="3.6"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>fd5cdaf4-d768-4c85-a238-ff6626665cc2</id>
@@ -1208,10 +1193,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="4.5" y="2.2"/>
-        <point x="4.5" y="2.4"/>
-        <point x="4.5" y="2.4"/>
-        <point x="4.5" y="2.4"/>
+        <point x="4.8" y="2.2"/>
+        <point x="4.8" y="2.4"/>
+        <point x="4.8" y="2.4"/>
+        <point x="4.8" y="2.4"/>
       </controlPoints2>
       <color hex="ff0000"/>
       <pointCount>FOUR</pointCount>
@@ -1245,8 +1230,8 @@
       </alphaPercent>
       <controlPoints2>
         <point x="7.3" y="2.9"/>
-        <point x="6.4" y="0.9"/>
-        <point x="10.0" y="1.9"/>
+        <point x="6.9" y="0.3"/>
+        <point x="9.6" y="2.0"/>
         <point x="9.6" y="2.3"/>
       </controlPoints2>
       <color hex="cc00cc"/>
@@ -1271,7 +1256,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="2.8"/>
+      <point x="6.0" y="2.8"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>9d251d80-4e51-40e6-9d42-ac5ade7f2600</id>
@@ -1286,7 +1271,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="2.9"/>
+      <point x="6.0" y="2.9"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>f58c5676-7aea-4f6b-8b72-db4bfb7dea12</id>
@@ -1301,7 +1286,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.2"/>
+      <point x="6.3" y="3.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>1feb9844-6b10-4aa2-bd03-a2ee28b0702e</id>
@@ -1316,7 +1301,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.3"/>
+      <point x="6.3" y="3.3"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>9505df6e-9198-4bfe-8dc2-0b584410d168</id>
@@ -1331,7 +1316,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="2.7"/>
+      <point x="6.0" y="2.7"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>9afa8c0d-39ef-4538-a58e-d728a7c21368</id>
@@ -1346,7 +1331,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.0"/>
+      <point x="6.0" y="3.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>31a1d4d1-e95c-4098-bd22-6ed80f751a13</id>
@@ -1394,9 +1379,9 @@
         <value>100</value>
       </alphaPercent>
       <points>
-        <point x="4.9" y="2.0"/>
-        <point x="4.5" y="1.6"/>
-        <point x="4.7" y="1.8"/>
+        <point x="4.5" y="2.0"/>
+        <point x="3.9" y="2.0"/>
+        <point x="4.2" y="2.0"/>
       </points>
       <bodyColor hex="ffffff"/>
       <borderColor hex="000000"/>
@@ -1418,9 +1403,9 @@
         <value>100</value>
       </alphaPercent>
       <points>
-        <point x="4.9" y="2.2"/>
-        <point x="4.3" y="1.6"/>
-        <point x="4.6" y="1.9"/>
+        <point x="4.5" y="2.2"/>
+        <point x="3.9" y="2.2"/>
+        <point x="4.2" y="2.2"/>
       </points>
       <bodyColor hex="ffffff"/>
       <borderColor hex="000000"/>
@@ -2138,7 +2123,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.0" y="2.7"/>
+      <point x="5.4" y="2.7"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>43889611-0aac-42fd-b923-46d8d7836759</id>
@@ -2168,7 +2153,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.4"/>
+      <point x="6.3" y="3.4"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>a764effa-6eaa-4103-b8af-2c3fd9f595ef</id>
@@ -2183,7 +2168,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.5"/>
+      <point x="6.0" y="3.5"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>22763f63-5a9a-4931-ad25-512a6aa9c228</id>
@@ -2198,7 +2183,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.0" y="2.3"/>
+      <point x="5.6" y="2.3"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>37304b76-460d-49e2-879c-4487a95e5ba3</id>
@@ -2213,7 +2198,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.0" y="2.2"/>
+      <point x="5.6" y="2.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>25b5f302-4552-494e-9639-d97262bccc83</id>
@@ -2228,7 +2213,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.0" y="2.1"/>
+      <point x="5.6" y="2.1"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>245c96b3-ebcc-45d4-8125-4b948c8dedbe</id>
@@ -2243,7 +2228,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.0" y="2.0"/>
+      <point x="5.6" y="2.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.PCBTerminalBlock>
       <id>9be9f950-7851-4270-95a4-163d1535cc9a</id>
@@ -2252,8 +2237,8 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints>
-        <point x="4.9" y="2.0"/>
-        <point x="4.9" y="2.2"/>
+        <point x="4.5" y="2.0"/>
+        <point x="4.5" y="2.2"/>
       </controlPoints>
       <count>_2</count>
       <orientation>DEFAULT</orientation>
@@ -2291,12 +2276,12 @@
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <length value="11.5" unit="mm"/>
+      <length value="5.0" unit="mm"/>
       <width value="8.0" unit="mm"/>
       <points>
-        <point x="4.3" y="2.6"/>
-        <point x="4.3" y="2.9"/>
-        <point x="4.3" y="2.75"/>
+        <point x="6.3" y="3.8"/>
+        <point x="6.4" y="4.0"/>
+        <point x="6.35" y="3.9"/>
       </points>
       <bodyColor hex="876b68"/>
       <borderColor hex="544341"/>
@@ -2327,42 +2312,42 @@
       </alphaPercent>
       <orientation>_180</orientation>
       <controlPoints>
-        <point x="5.5" y="4.2"/>
-        <point x="5.5" y="4.1"/>
-        <point x="5.5" y="4.0"/>
-        <point x="5.5" y="3.9"/>
-        <point x="5.5" y="3.8"/>
-        <point x="5.5" y="3.7"/>
-        <point x="5.5" y="3.6"/>
-        <point x="5.5" y="3.5"/>
-        <point x="5.5" y="3.4"/>
-        <point x="5.5" y="3.3"/>
-        <point x="5.5" y="3.2"/>
-        <point x="5.5" y="3.1"/>
-        <point x="5.5" y="3.0"/>
-        <point x="5.5" y="2.9"/>
-        <point x="5.5" y="2.8"/>
-        <point x="4.9" y="4.2"/>
-        <point x="4.9" y="4.1"/>
-        <point x="4.9" y="4.0"/>
-        <point x="4.9" y="3.9"/>
-        <point x="4.9" y="3.8"/>
-        <point x="4.9" y="3.7"/>
-        <point x="4.9" y="3.6"/>
-        <point x="4.9" y="3.5"/>
-        <point x="4.9" y="3.4"/>
-        <point x="4.9" y="3.3"/>
-        <point x="4.9" y="3.2"/>
-        <point x="4.9" y="3.1"/>
-        <point x="4.9" y="3.0"/>
-        <point x="4.9" y="2.9"/>
-        <point x="4.9" y="2.8"/>
-        <point x="5.1" y="4.3"/>
-        <point x="5.1" y="4.2"/>
-        <point x="5.2" y="4.3"/>
+        <point x="5.8" y="4.2"/>
+        <point x="5.8" y="4.1"/>
+        <point x="5.8" y="4.0"/>
+        <point x="5.8" y="3.9"/>
+        <point x="5.8" y="3.8"/>
+        <point x="5.8" y="3.7"/>
+        <point x="5.8" y="3.6"/>
+        <point x="5.8" y="3.5"/>
+        <point x="5.8" y="3.4"/>
+        <point x="5.8" y="3.3"/>
+        <point x="5.8" y="3.2"/>
+        <point x="5.8" y="3.1"/>
+        <point x="5.8" y="3.0"/>
+        <point x="5.8" y="2.9"/>
+        <point x="5.8" y="2.8"/>
         <point x="5.2" y="4.2"/>
-        <point x="5.3" y="4.3"/>
-        <point x="5.3" y="4.2"/>
+        <point x="5.2" y="4.1"/>
+        <point x="5.2" y="4.0"/>
+        <point x="5.2" y="3.9"/>
+        <point x="5.2" y="3.8"/>
+        <point x="5.2" y="3.7"/>
+        <point x="5.2" y="3.6"/>
+        <point x="5.2" y="3.5"/>
+        <point x="5.2" y="3.4"/>
+        <point x="5.2" y="3.3"/>
+        <point x="5.2" y="3.2"/>
+        <point x="5.2" y="3.1"/>
+        <point x="5.2" y="3.0"/>
+        <point x="5.2" y="2.9"/>
+        <point x="5.2" y="2.8"/>
+        <point x="5.4" y="4.3"/>
+        <point x="5.4" y="4.2"/>
+        <point x="5.5" y="4.3"/>
+        <point x="5.5" y="4.2"/>
+        <point x="5.6" y="4.3"/>
+        <point x="5.6" y="4.2"/>
       </controlPoints>
       <bodyColor hex="00878f"/>
       <version>CLASSIC</version>
@@ -2403,19 +2388,19 @@
         <value>100</value>
       </alphaPercent>
       <value>DCF77</value>
-      <orientation>DEFAULT</orientation>
+      <orientation>_180</orientation>
       <pinCount>_8</pinCount>
       <pinSpacing value="0.1" unit="in"/>
       <rowSpacing value="0.3" unit="in"/>
       <controlPoints>
-        <point x="6.6" y="4.5"/>
-        <point x="6.6" y="4.6"/>
-        <point x="6.6" y="4.7"/>
-        <point x="6.6" y="4.8"/>
-        <point x="6.9" y="4.5"/>
-        <point x="6.9" y="4.6"/>
-        <point x="6.9" y="4.7"/>
-        <point x="6.9" y="4.8"/>
+        <point x="3.9" y="4.4"/>
+        <point x="3.9" y="4.3"/>
+        <point x="3.9" y="4.2"/>
+        <point x="3.9" y="4.1"/>
+        <point x="3.6" y="4.4"/>
+        <point x="3.6" y="4.3"/>
+        <point x="3.6" y="4.2"/>
+        <point x="3.6" y="4.1"/>
       </controlPoints>
       <display>VALUE</display>
       <bodyColor hex="808080"/>
@@ -2423,7 +2408,7 @@
       <labelColor hex="ffffff"/>
       <indentColor hex="595959"/>
       <displayNumbers>NAMES</displayNumbers>
-      <pinNames>GND, SIG, SIG ,VCC</pinNames>
+      <pinNames>VCC, SIG, SIG ,GND</pinNames>
     </diylc.semiconductors.DIL__IC>
     <diylc.semiconductors.DIL__IC>
       <id>cbeb3a4d-82e2-4864-9009-d4796302f9e2</id>
@@ -2469,9 +2454,9 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints>
-        <point x="6.2" y="3.8"/>
-        <point x="6.2" y="4.0"/>
-        <point x="6.2" y="4.2"/>
+        <point x="4.5" y="3.9"/>
+        <point x="4.5" y="4.1"/>
+        <point x="4.5" y="4.3"/>
       </controlPoints>
       <count>_3</count>
       <orientation>DEFAULT</orientation>
@@ -2494,14 +2479,14 @@
       <pinSpacing value="0.1" unit="in"/>
       <rowSpacing value="0.3" unit="in"/>
       <controlPoints>
-        <point x="5.8" y="2.0"/>
-        <point x="5.8" y="2.1"/>
-        <point x="5.8" y="2.2"/>
-        <point x="5.8" y="2.3"/>
-        <point x="6.1" y="2.0"/>
-        <point x="6.1" y="2.1"/>
-        <point x="6.1" y="2.2"/>
-        <point x="6.1" y="2.3"/>
+        <point x="5.4" y="2.0"/>
+        <point x="5.4" y="2.1"/>
+        <point x="5.4" y="2.2"/>
+        <point x="5.4" y="2.3"/>
+        <point x="5.7" y="2.0"/>
+        <point x="5.7" y="2.1"/>
+        <point x="5.7" y="2.2"/>
+        <point x="5.7" y="2.3"/>
       </controlPoints>
       <display>VALUE</display>
       <bodyColor hex="808080"/>
@@ -2520,9 +2505,9 @@
       <length value="0.5" unit="in"/>
       <width value="0.125" unit="in"/>
       <points>
-        <point x="6.4" y="3.7"/>
-        <point x="6.9" y="3.3"/>
-        <point x="6.65" y="3.5"/>
+        <point x="6.6" y="3.7"/>
+        <point x="7.0" y="3.3"/>
+        <point x="6.8" y="3.5"/>
       </points>
       <bodyColor hex="82cffd"/>
       <borderColor hex="5b90b1"/>
@@ -2548,9 +2533,9 @@
       <pinout>BJT_CBE</pinout>
       <orientation>DEFAULT</orientation>
       <controlPoints>
-        <point x="7.1" y="3.6"/>
-        <point x="7.1" y="3.7"/>
-        <point x="7.1" y="3.8"/>
+        <point x="7.2" y="3.6"/>
+        <point x="7.2" y="3.7"/>
+        <point x="7.2" y="3.8"/>
       </controlPoints>
       <bodyColor hex="808080"/>
       <borderColor hex="595959"/>
@@ -2662,9 +2647,9 @@
         <value>100</value>
       </alphaPercent>
       <points>
-        <point x="4.4" y="2.4"/>
-        <point x="4.4" y="4.2"/>
-        <point x="4.4" y="3.3"/>
+        <point x="4.7" y="2.4"/>
+        <point x="4.7" y="4.2"/>
+        <point x="4.7" y="3.3"/>
       </points>
       <bodyColor hex="ffffff"/>
       <borderColor hex="000000"/>
@@ -2686,9 +2671,9 @@
         <value>100</value>
       </alphaPercent>
       <points>
-        <point x="4.7" y="2.6"/>
-        <point x="4.7" y="4.1"/>
-        <point x="4.7" y="3.35"/>
+        <point x="4.9" y="2.6"/>
+        <point x="4.9" y="4.1"/>
+        <point x="4.9" y="3.35"/>
       </points>
       <bodyColor hex="ffffff"/>
       <borderColor hex="000000"/>
@@ -2713,7 +2698,7 @@
         <point x="4.6" y="3.6"/>
         <point x="4.3" y="3.0"/>
         <point x="4.7" y="2.2"/>
-        <point x="5.7" y="2.3"/>
+        <point x="5.3" y="2.3"/>
       </controlPoints2>
       <color hex="00ff00"/>
       <pointCount>FOUR</pointCount>
@@ -2731,7 +2716,7 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="5.7" y="2.2"/>
+        <point x="5.3" y="2.2"/>
         <point x="4.9" y="2.4"/>
         <point x="4.5" y="2.6"/>
         <point x="4.6" y="3.5"/>
@@ -2758,7 +2743,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.7" y="4.2"/>
+      <point x="6.0" y="4.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>b40cf5be-cd5c-47f2-9182-4ce297615a90</id>
@@ -2803,7 +2788,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.2" y="3.1"/>
+      <point x="6.0" y="3.1"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.CurvedTrace>
       <id>f4265187-c56d-4f18-8c82-a59d624843e7</id>
@@ -2812,10 +2797,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.6" y="4.6"/>
-        <point x="6.5" y="4.6"/>
-        <point x="6.5" y="4.7"/>
-        <point x="6.6" y="4.7"/>
+        <point x="3.9" y="4.3"/>
+        <point x="4.0" y="4.3"/>
+        <point x="4.0" y="4.2"/>
+        <point x="3.9" y="4.2"/>
       </controlPoints2>
       <color hex="990099"/>
       <pointCount>FOUR</pointCount>
@@ -2869,7 +2854,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.7" y="4.3"/>
+      <point x="6.0" y="4.3"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>07869e1b-b123-4969-93c0-13b714616262</id>
@@ -2884,7 +2869,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.3" y="2.2"/>
+      <point x="5.2" y="2.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>c587917e-81e6-4785-b0d1-dce2e847fff3</id>
@@ -2968,10 +2953,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="4.5" y="2.9"/>
-        <point x="4.4" y="3.0"/>
-        <point x="4.3" y="5.4"/>
-        <point x="6.0" y="4.2"/>
+        <point x="4.8" y="2.9"/>
+        <point x="4.8" y="3.0"/>
+        <point x="4.8" y="4.2"/>
+        <point x="4.8" y="4.3"/>
       </controlPoints2>
       <color hex="ff9966"/>
       <pointCount>FOUR</pointCount>
@@ -2989,10 +2974,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.5" y="2.0"/>
-        <point x="6.5" y="2.1"/>
-        <point x="6.5" y="2.2"/>
-        <point x="6.5" y="2.4"/>
+        <point x="7.1" y="2.0"/>
+        <point x="7.1" y="2.1"/>
+        <point x="7.1" y="2.2"/>
+        <point x="7.1" y="2.4"/>
       </controlPoints2>
       <color hex="ff0000"/>
       <pointCount>FOUR</pointCount>
@@ -3010,10 +2995,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.3" y="2.4"/>
-        <point x="6.3" y="2.5"/>
-        <point x="6.3" y="2.6"/>
-        <point x="6.3" y="3.2"/>
+        <point x="7.0" y="2.4"/>
+        <point x="7.0" y="2.5"/>
+        <point x="7.0" y="2.6"/>
+        <point x="7.0" y="3.2"/>
       </controlPoints2>
       <color hex="ff0000"/>
       <pointCount>FOUR</pointCount>
@@ -3039,6 +3024,237 @@
       <holeSpacing value="0.1" unit="in"/>
       <point x="6.7" y="3.8"/>
     </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>a861f8b1-33e3-45ff-a714-cd4c30d6bfae</id>
+      <name>Cut24</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="4.3"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>aa37e332-ad11-43a4-9208-49343261e863</id>
+      <name>Cut33</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="4.0"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>939205d9-76b3-41bc-a59b-1b9556afe917</id>
+      <name>Cut50</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.9"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>f39c758a-a10a-41a9-b6db-3daa5be957f3</id>
+      <name>Cut52</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.8"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>95417bf6-3b4f-4f81-afbc-4ecdf266b371</id>
+      <name>Cut53</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.7"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>4b224395-dc26-40f6-966b-a9544674c232</id>
+      <name>Cut54</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.6"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>f0baed24-b74e-4761-b712-77e298ec753d</id>
+      <name>Cut61</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.5"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>94430e2c-b67a-47df-b0ed-880bdbe94e1a</id>
+      <name>Cut124</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.4"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>2f4b2a5a-d1a4-44f8-9c58-48980e369aee</id>
+      <name>Cut127</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.3"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>e5e6aedb-04d8-41a2-b3a6-a9ddf0717ea9</id>
+      <name>Cut133</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.2"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>100dfcb9-dc2b-41f9-8295-432f3502a85d</id>
+      <name>Cut134</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.1"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>b41b01ae-9610-48cd-8cd1-db8148b897da</id>
+      <name>Cut135</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="3.0"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>c9481930-b92e-4ac9-b9f6-80d3bb7e76a8</id>
+      <name>Cut137</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="2.8"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>292e1b61-02d9-4d19-bd74-6fe07f35a7df</id>
+      <name>Cut138</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.0" y="2.7"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.CurvedTrace>
+      <id>7a58e4ed-aba6-4124-8a1d-700b0f227dd0</id>
+      <name>Trace2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="6.0" y="3.8"/>
+        <point x="5.8" y="5.1"/>
+        <point x="4.8" y="5.3"/>
+        <point x="4.6" y="3.9"/>
+      </controlPoints2>
+      <color hex="990099"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="1.0" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
     <diylc.connectivity.SolderPad>
       <id>6454217e-bd4f-4617-8d85-a8afad19fdd4</id>
       <name>Pad1</name>
@@ -4248,9 +4464,9 @@
       <length value="0.5" unit="in"/>
       <width value="0.125" unit="in"/>
       <points>
-        <point x="6.4" y="3.8"/>
-        <point x="6.9" y="3.7"/>
-        <point x="6.65" y="3.75"/>
+        <point x="6.5" y="3.8"/>
+        <point x="7.1" y="3.7"/>
+        <point x="6.8" y="3.75"/>
       </points>
       <bodyColor hex="82cffd"/>
       <borderColor hex="5b90b1"/>
@@ -4266,10 +4482,37 @@
       <colorCode>_4_BAND</colorCode>
       <shape>Standard</shape>
     </diylc.passive.Resistor>
+    <diylc.passive.Resistor>
+      <id>e6ceebfc-c298-41a4-b6d6-80d932ed2547</id>
+      <name>R21</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="0.5" unit="in"/>
+      <width value="0.125" unit="in"/>
+      <points>
+        <point x="6.4" y="3.8"/>
+        <point x="7.0" y="4.0"/>
+        <point x="6.7" y="3.9"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>VALUE</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="2.2" unit="K"/>
+      <power>HALF</power>
+      <colorCode>_4_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
     <diylc.misc.Label>
       <id>b37bd4cc-4d62-4ff0-8549-2b6d46c0101c</id>
       <name>LAB25</name>
-      <point x="4.4" y="1.5"/>
+      <point x="4.0" y="2.1"/>
       <text>USB 5V in</text>
       <font name="Dialog.plain" size="14" style="0"/>
       <color hex="000000"/>
