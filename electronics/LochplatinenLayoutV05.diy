@@ -458,10 +458,10 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.1" y="3.4"/>
-        <point x="6.1" y="3.5"/>
-        <point x="6.1" y="4.0"/>
-        <point x="6.1" y="4.1"/>
+        <point x="6.2" y="3.4"/>
+        <point x="6.2" y="3.5"/>
+        <point x="6.2" y="4.0"/>
+        <point x="6.2" y="4.1"/>
       </controlPoints2>
       <color hex="00ffff"/>
       <pointCount>FOUR</pointCount>
@@ -479,8 +479,8 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="6.2" y="3.3"/>
-        <point x="6.2" y="3.4"/>
+        <point x="6.4" y="3.3"/>
+        <point x="6.4" y="3.4"/>
         <point x="6.1" y="5.5"/>
         <point x="7.6" y="3.8"/>
       </controlPoints2>
@@ -521,10 +521,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="4.5" y="4.3"/>
-        <point x="4.1" y="4.3"/>
-        <point x="3.8" y="4.5"/>
-        <point x="3.9" y="4.4"/>
+        <point x="4.5" y="2.9"/>
+        <point x="3.8" y="2.9"/>
+        <point x="3.8" y="2.8"/>
+        <point x="3.7" y="2.9"/>
       </controlPoints2>
       <color hex="ff9966"/>
       <pointCount>FOUR</pointCount>
@@ -542,10 +542,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="4.5" y="3.9"/>
-        <point x="4.1" y="3.9"/>
-        <point x="4.1" y="4.2"/>
-        <point x="3.9" y="4.2"/>
+        <point x="4.5" y="2.5"/>
+        <point x="3.6" y="2.5"/>
+        <point x="3.9" y="2.8"/>
+        <point x="3.7" y="2.7"/>
       </controlPoints2>
       <color hex="990099"/>
       <pointCount>FOUR</pointCount>
@@ -578,10 +578,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="4.5" y="4.1"/>
-        <point x="4.1" y="4.1"/>
-        <point x="3.8" y="4.2"/>
-        <point x="3.9" y="4.1"/>
+        <point x="4.5" y="2.7"/>
+        <point x="3.9" y="2.6"/>
+        <point x="3.7" y="2.7"/>
+        <point x="3.7" y="2.6"/>
       </controlPoints2>
       <color hex="000000"/>
       <pointCount>FOUR</pointCount>
@@ -1209,7 +1209,7 @@
       </alphaPercent>
       <controlPoints2>
         <point x="7.3" y="2.9"/>
-        <point x="6.9" y="0.3"/>
+        <point x="7.0" y="-0.1"/>
         <point x="9.6" y="2.0"/>
         <point x="9.6" y="2.3"/>
       </controlPoints2>
@@ -1265,7 +1265,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.4" y="3.2"/>
+      <point x="6.5" y="3.2"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>1feb9844-6b10-4aa2-bd03-a2ee28b0702e</id>
@@ -1280,7 +1280,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.4" y="3.3"/>
+      <point x="6.5" y="3.3"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>9505df6e-9198-4bfe-8dc2-0b584410d168</id>
@@ -2132,7 +2132,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="6.4" y="3.4"/>
+      <point x="6.5" y="3.4"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
       <id>a764effa-6eaa-4103-b8af-2c3fd9f595ef</id>
@@ -2372,14 +2372,14 @@
       <pinSpacing value="0.1" unit="in"/>
       <rowSpacing value="0.3" unit="in"/>
       <controlPoints>
-        <point x="3.9" y="4.4"/>
-        <point x="3.9" y="4.3"/>
-        <point x="3.9" y="4.2"/>
-        <point x="3.9" y="4.1"/>
-        <point x="3.6" y="4.4"/>
-        <point x="3.6" y="4.3"/>
-        <point x="3.6" y="4.2"/>
-        <point x="3.6" y="4.1"/>
+        <point x="3.7" y="2.9"/>
+        <point x="3.7" y="2.8"/>
+        <point x="3.7" y="2.7"/>
+        <point x="3.7" y="2.6"/>
+        <point x="3.4" y="2.9"/>
+        <point x="3.4" y="2.8"/>
+        <point x="3.4" y="2.7"/>
+        <point x="3.4" y="2.6"/>
       </controlPoints>
       <display>VALUE</display>
       <bodyColor hex="808080"/>
@@ -2433,9 +2433,9 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints>
-        <point x="4.5" y="3.9"/>
-        <point x="4.5" y="4.1"/>
-        <point x="4.5" y="4.3"/>
+        <point x="4.5" y="2.5"/>
+        <point x="4.5" y="2.7"/>
+        <point x="4.5" y="2.9"/>
       </controlPoints>
       <count>_3</count>
       <orientation>DEFAULT</orientation>
@@ -2560,9 +2560,9 @@
       <pinout>BJT_CBE</pinout>
       <orientation>DEFAULT</orientation>
       <controlPoints>
-        <point x="6.8" y="2.7"/>
-        <point x="6.8" y="2.8"/>
-        <point x="6.8" y="2.9"/>
+        <point x="7.1" y="2.7"/>
+        <point x="7.1" y="2.8"/>
+        <point x="7.1" y="2.9"/>
       </controlPoints>
       <bodyColor hex="808080"/>
       <borderColor hex="595959"/>
@@ -2761,10 +2761,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="3.9" y="4.3"/>
-        <point x="4.0" y="4.3"/>
-        <point x="4.0" y="4.2"/>
-        <point x="3.9" y="4.2"/>
+        <point x="3.7" y="2.8"/>
+        <point x="3.8" y="2.8"/>
+        <point x="3.8" y="2.7"/>
+        <point x="3.7" y="2.7"/>
       </controlPoints2>
       <color hex="990099"/>
       <pointCount>FOUR</pointCount>
@@ -2911,37 +2911,16 @@
       <point x="9.7" y="3.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.CurvedTrace>
-      <id>5d5f0d4b-b59f-441b-b823-5121e1ae60d9</id>
-      <name>Trace37</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <controlPoints2>
-        <point x="4.8" y="2.9"/>
-        <point x="4.8" y="3.0"/>
-        <point x="4.8" y="4.2"/>
-        <point x="4.8" y="4.3"/>
-      </controlPoints2>
-      <color hex="ff9966"/>
-      <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
-      <smooth>true</smooth>
-      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
-      <size value="1.0" unit="mm"/>
-      <layer>_1</layer>
-      <endingStyle>Round</endingStyle>
-    </diylc.connectivity.CurvedTrace>
-    <diylc.connectivity.CurvedTrace>
       <id>f2937362-0401-4a6e-912c-4178d27ac55d</id>
       <name>Trace38</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="7.2" y="2.0"/>
-        <point x="7.2" y="2.1"/>
-        <point x="7.2" y="2.3"/>
-        <point x="7.2" y="2.4"/>
+        <point x="7.5" y="2.0"/>
+        <point x="7.5" y="2.1"/>
+        <point x="7.5" y="2.3"/>
+        <point x="7.5" y="2.4"/>
       </controlPoints2>
       <color hex="ff0000"/>
       <pointCount>FOUR</pointCount>
@@ -3183,27 +3162,6 @@
       <holeSpacing value="0.1" unit="in"/>
       <point x="5.0" y="2.7"/>
     </diylc.connectivity.TraceCut>
-    <diylc.connectivity.CurvedTrace>
-      <id>7a58e4ed-aba6-4124-8a1d-700b0f227dd0</id>
-      <name>Trace2</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <controlPoints2>
-        <point x="6.0" y="3.8"/>
-        <point x="6.0" y="5.2"/>
-        <point x="4.5" y="4.7"/>
-        <point x="4.6" y="3.9"/>
-      </controlPoints2>
-      <color hex="990099"/>
-      <pointCount>FOUR</pointCount>
-      <style>SOLID</style>
-      <smooth>true</smooth>
-      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
-      <size value="1.0" unit="mm"/>
-      <layer>_1</layer>
-      <endingStyle>Round</endingStyle>
-    </diylc.connectivity.CurvedTrace>
     <diylc.connectivity.TraceCut>
       <id>cd423db9-ebcb-422e-aefd-73a0ccfe7dc8</id>
       <name>Cut27</name>
@@ -3220,7 +3178,7 @@
       <point x="7.5" y="3.6"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
-      <id>cd423db9-ebcb-422e-aefd-73a0ccfe7dc8</id>
+      <id>80822a6b-2174-4871-9d00-3cd78e6c19c4</id>
       <name>Cut28</name>
       <alphaPercent>
         <value>100</value>
@@ -3250,7 +3208,7 @@
       <point x="7.5" y="3.0"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.TraceCut>
-      <id>c0c4e442-0921-4f1f-9f11-b687366ed880</id>
+      <id>33ba759f-b2fa-4ded-8f93-40fb8e3161b6</id>
       <name>Cut120</name>
       <alphaPercent>
         <value>100</value>
@@ -3285,336 +3243,153 @@
       <layer>_1</layer>
       <endingStyle>Round</endingStyle>
     </diylc.connectivity.CurvedTrace>
-    <diylc.connectivity.SolderPad>
-      <id>6454217e-bd4f-4617-8d85-a8afad19fdd4</id>
-      <name>Pad1</name>
+    <diylc.connectivity.CurvedTrace>
+      <id>9b955940-eb43-40f2-b069-68f4eb829cc8</id>
+      <name>Trace39</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
+      <controlPoints2>
+        <point x="4.8" y="2.6"/>
+        <point x="4.8" y="2.7"/>
+        <point x="4.8" y="2.7"/>
+        <point x="4.8" y="2.7"/>
+      </controlPoints2>
       <color hex="000000"/>
-      <point x="10.1" y="2.4"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="1.0" unit="mm"/>
       <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>f6be2438-3284-4d8a-b6ea-6f15d0769a8e</id>
-      <name>Pad2</name>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.TraceCut>
+      <id>e19fa15b-63bf-4bf3-a540-1e8e528af6db</id>
+      <name>Cut67</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.2"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>9ef272df-979e-4821-81a5-ea0f3ae896a2</id>
-      <name>Pad3</name>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.2" y="2.5"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>47bac6af-78bc-4f53-97cd-72707d2a3e33</id>
+      <name>Cut136</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.3"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>6e05b0cf-ae6f-4c47-8500-301321539e53</id>
-      <name>Pad4</name>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="6.8" y="2.7"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>e8c893a0-8a92-442c-819e-e09e3baa49a0</id>
+      <name>Cut139</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>d414ab1f-9bb7-41ed-bdd0-ec9d81f868b9</id>
-      <name>Pad5</name>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="6.8" y="2.8"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>a2376473-1c23-4412-a308-18928e867100</id>
+      <name>Cut140</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>0337a2d8-3339-4076-804d-0d951d5bbdf9</id>
-      <name>Pad6</name>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="6.8" y="2.9"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.CurvedTrace>
+      <id>34cacc39-f069-4c96-860c-1b8842aced91</id>
+      <name>Trace2</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.7"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
+      <controlPoints2>
+        <point x="6.1" y="2.7"/>
+        <point x="6.1" y="2.8"/>
+        <point x="6.1" y="3.7"/>
+        <point x="6.1" y="3.8"/>
+      </controlPoints2>
+      <color hex="990099"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="1.0" unit="mm"/>
       <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>60c16593-663b-4412-9044-8f1a916b979a</id>
-      <name>Pad7</name>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>3a79de16-eea6-4e9a-b051-93c51b274d87</id>
+      <name>Trace37</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.8"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
+      <controlPoints2>
+        <point x="6.6" y="2.5"/>
+        <point x="6.6" y="2.6"/>
+        <point x="6.6" y="2.7"/>
+        <point x="6.6" y="2.8"/>
+      </controlPoints2>
+      <color hex="990099"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="1.0" unit="mm"/>
       <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>6d011594-5550-465a-a31e-afe8a0e76799</id>
-      <name>Pad8</name>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CopperTrace>
+      <id>0787d436-ccb9-4546-a762-74ee8e85078e</id>
+      <name>Trace40</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="2.9"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
+      <points>
+        <point x="6.5" y="2.9"/>
+        <point x="6.5" y="2.6"/>
+        <point x="6.5" y="2.75"/>
+      </points>
+      <bodyColor hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="000000"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <thickness value="1.0" unit="mm"/>
       <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>2d6b1c2c-84e6-4ef6-932b-54187d7826ed</id>
-      <name>Pad9</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.0"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>d0b7ac62-ff00-4d3c-9f09-e029e5f736d2</id>
-      <name>Pad10</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.2"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>e093266f-77be-4fb4-8852-f5b820c56c2e</id>
-      <name>Pad11</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.1"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>553d8796-f7b4-4dbd-a3cf-d677b3437eac</id>
-      <name>Pad12</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.3"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>057093b4-803c-41f4-a8df-072eaef76482</id>
-      <name>Pad13</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.4"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>b03d73af-a47f-4038-a450-27feb1f2c88e</id>
-      <name>Pad14</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.5"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>c87e369c-9989-4982-81a4-57dc7887f272</id>
-      <name>Pad15</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.6"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>805557eb-8906-46fd-a27b-4cbee1f423ec</id>
-      <name>Pad16</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.7"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>3cb60597-3715-4de6-833e-ce22d935b21f</id>
-      <name>Pad17</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.8"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>0b6577e6-1630-4f9b-8590-32d1ec752e2a</id>
-      <name>Pad18</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="3.9"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>fdfec819-c49d-47cf-8bac-91bb2c25e1c9</id>
-      <name>Pad19</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="4.0"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>4fde1738-55e0-409e-930c-3a84e6df9b2e</id>
-      <name>Pad20</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="4.1"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>506ab8e1-7b6f-435b-9426-d928a592a280</id>
-      <name>Pad21</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="4.2"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
-    <diylc.connectivity.SolderPad>
-      <id>d26ab7ad-9e56-4061-9ca8-e35742e90141</id>
-      <name>Pad22</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <size value="0.09" unit="in"/>
-      <color hex="000000"/>
-      <point x="10.1" y="4.3"/>
-      <type>ROUND</type>
-      <holeSize value="0.8" unit="mm"/>
-      <layer>_1</layer>
-      <holeType>NTPH</holeType>
-      <nodeName></nodeName>
-    </diylc.connectivity.SolderPad>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CopperTrace>
     <diylc.passive.Resistor>
       <id>10776f12-9d13-4b4e-97af-b5015cd09fd0</id>
       <name>R1</name>
@@ -4535,6 +4310,81 @@
       <moveLabel>false</moveLabel>
       <hideShortLeads>false</hideShortLeads>
       <value value="2.2" unit="K"/>
+      <power>HALF</power>
+      <colorCode>_4_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.semiconductors.TransistorTO92>
+      <id>c4ef61ad-c5c3-43db-98c0-0081afa19534</id>
+      <name>Q4</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value>BC548C</value>
+      <pinout>BJT_CBE</pinout>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="6.2" y="2.7"/>
+        <point x="6.2" y="2.8"/>
+        <point x="6.2" y="2.9"/>
+      </controlPoints>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="000000"/>
+      <display>VALUE</display>
+      <folded>false</folded>
+      <pinSpacing value="2.54" unit="mm"/>
+    </diylc.semiconductors.TransistorTO92>
+    <diylc.passive.Resistor>
+      <id>3bba7bd6-b361-4eac-bc9b-9297065beb10</id>
+      <name>R22</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="0.5" unit="in"/>
+      <width value="0.125" unit="in"/>
+      <points>
+        <point x="4.8" y="2.5"/>
+        <point x="5.3" y="2.5"/>
+        <point x="5.05" y="2.5"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>VALUE</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="1.0" unit="K"/>
+      <power>HALF</power>
+      <colorCode>_4_BAND</colorCode>
+      <shape>Standard</shape>
+    </diylc.passive.Resistor>
+    <diylc.passive.Resistor>
+      <id>bad7f635-a50d-4e20-8bc9-5e97e3e2db0c</id>
+      <name>R23</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="0.5" unit="in"/>
+      <width value="0.125" unit="in"/>
+      <points>
+        <point x="6.7" y="2.7"/>
+        <point x="6.7" y="2.0"/>
+        <point x="6.7" y="2.35"/>
+      </points>
+      <bodyColor hex="82cffd"/>
+      <borderColor hex="5b90b1"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="cccccc"/>
+      <display>VALUE</display>
+      <flipStanding>false</flipStanding>
+      <labelOrientation>Directional</labelOrientation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <value value="1.0" unit="K"/>
       <power>HALF</power>
       <colorCode>_4_BAND</colorCode>
       <shape>Standard</shape>
