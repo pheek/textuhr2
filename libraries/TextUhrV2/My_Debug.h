@@ -19,6 +19,6 @@
 
 // debug only: if next line is omitted (or commented), no Serial.outs are done.
 // otherwise all debug is done (Serial.out)
-//#define DEBUG_METHOD
+#define DEBUG_METHOD
 
 #endif

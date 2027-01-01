@@ -382,8 +382,8 @@
       <controlPoints2>
         <point x="7.7" y="3.6"/>
         <point x="7.7" y="3.7"/>
-        <point x="7.7" y="4.2"/>
-        <point x="7.7" y="4.3"/>
+        <point x="7.7" y="3.7"/>
+        <point x="7.7" y="3.7"/>
       </controlPoints2>
       <color hex="ff0000"/>
       <pointCount>FOUR</pointCount>
@@ -523,8 +523,8 @@
       <controlPoints2>
         <point x="4.5" y="2.9"/>
         <point x="4.1" y="2.9"/>
-        <point x="3.9" y="2.8"/>
-        <point x="3.7" y="2.8"/>
+        <point x="4.0" y="2.7"/>
+        <point x="3.9" y="2.7"/>
       </controlPoints2>
       <color hex="ff6633"/>
       <pointCount>FOUR</pointCount>
@@ -544,8 +544,8 @@
       <controlPoints2>
         <point x="4.5" y="2.5"/>
         <point x="4.1" y="2.5"/>
-        <point x="3.9" y="2.6"/>
-        <point x="3.7" y="2.6"/>
+        <point x="4.1" y="2.5"/>
+        <point x="3.9" y="2.5"/>
       </controlPoints2>
       <color hex="990099"/>
       <pointCount>FOUR</pointCount>
@@ -569,7 +569,7 @@
       <cutBetweenHoles>false</cutBetweenHoles>
       <orientation>VERTICAL</orientation>
       <holeSpacing value="0.1" unit="in"/>
-      <point x="5.8" y="3.9"/>
+      <point x="5.5" y="3.9"/>
     </diylc.connectivity.TraceCut>
     <diylc.connectivity.CurvedTrace>
       <id>b43f357e-0283-4ceb-b66d-09c1c16f4d8f</id>
@@ -580,8 +580,8 @@
       <controlPoints2>
         <point x="4.5" y="2.7"/>
         <point x="4.1" y="2.7"/>
-        <point x="3.9" y="2.7"/>
-        <point x="3.7" y="2.7"/>
+        <point x="4.0" y="2.6"/>
+        <point x="3.9" y="2.6"/>
       </controlPoints2>
       <color hex="000000"/>
       <pointCount>FOUR</pointCount>
@@ -2249,40 +2249,6 @@
       <folded>false</folded>
       <pinSpacing value="2.54" unit="mm"/>
     </diylc.semiconductors.TransistorTO92>
-    <diylc.passive.RadialElectrolytic>
-      <id>da5e8b8d-ac04-458d-bfab-1e9cc567d069</id>
-      <name>C1</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <length value="5.0" unit="mm"/>
-      <width value="8.0" unit="mm"/>
-      <points>
-        <point x="6.9" y="2.1"/>
-        <point x="7.1" y="2.3"/>
-        <point x="7.0" y="2.2"/>
-      </points>
-      <bodyColor hex="876b68"/>
-      <borderColor hex="544341"/>
-      <labelColor hex="ffffff"/>
-      <leadColor hex="cccccc"/>
-      <display>NAME</display>
-      <flipStanding>false</flipStanding>
-      <labelOrientation>Directional</labelOrientation>
-      <moveLabel>false</moveLabel>
-      <hideShortLeads>false</hideShortLeads>
-      <pinSpacing value="3.5" unit="mm"/>
-      <type>Elna Silmic II</type>
-      <value value="100.0" unit="uF"/>
-      <voltage>_63V</voltage>
-      <voltageNew value="6.3" unit="V"/>
-      <markerColor hex="cccccc"/>
-      <tickColor hex="544341"/>
-      <polarized>true</polarized>
-      <folded>false</folded>
-      <height value="0.4" unit="in"/>
-      <invert>false</invert>
-    </diylc.passive.RadialElectrolytic>
     <diylc.micro.ArduinoNano>
       <id>1e791c89-f1d5-401b-b785-1984e8d8b7d9</id>
       <name>MCU2</name>
@@ -2372,14 +2338,14 @@
       <pinSpacing value="0.1" unit="in"/>
       <rowSpacing value="0.3" unit="in"/>
       <controlPoints>
-        <point x="3.7" y="2.8"/>
-        <point x="3.7" y="2.7"/>
-        <point x="3.7" y="2.6"/>
-        <point x="3.7" y="2.5"/>
-        <point x="3.4" y="2.8"/>
-        <point x="3.4" y="2.7"/>
-        <point x="3.4" y="2.6"/>
-        <point x="3.4" y="2.5"/>
+        <point x="3.9" y="2.7"/>
+        <point x="3.9" y="2.6"/>
+        <point x="3.9" y="2.5"/>
+        <point x="3.9" y="2.4"/>
+        <point x="3.6" y="2.7"/>
+        <point x="3.6" y="2.6"/>
+        <point x="3.6" y="2.5"/>
+        <point x="3.6" y="2.4"/>
       </controlPoints>
       <display>VALUE</display>
       <bodyColor hex="808080"/>
@@ -2761,10 +2727,10 @@
         <value>100</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="3.7" y="2.5"/>
-        <point x="3.8" y="2.5"/>
-        <point x="3.8" y="2.7"/>
-        <point x="3.7" y="2.7"/>
+        <point x="3.9" y="2.4"/>
+        <point x="4.0" y="2.4"/>
+        <point x="4.0" y="2.6"/>
+        <point x="3.9" y="2.6"/>
       </controlPoints2>
       <color hex="000000"/>
       <pointCount>FOUR</pointCount>
@@ -3309,30 +3275,6 @@
       <holeSpacing value="0.1" unit="in"/>
       <point x="6.8" y="2.9"/>
     </diylc.connectivity.TraceCut>
-    <diylc.connectivity.CopperTrace>
-      <id>bc24dc40-5aa8-4833-9e50-23e43ab80a6a</id>
-      <name>Trace2</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <points>
-        <point x="4.8" y="2.9"/>
-        <point x="5.7" y="2.3"/>
-        <point x="5.25" y="2.6"/>
-      </points>
-      <bodyColor hex="ffffff"/>
-      <borderColor hex="000000"/>
-      <labelColor hex="000000"/>
-      <leadColor hex="ff6633"/>
-      <display>NAME</display>
-      <flipStanding>false</flipStanding>
-      <labelOrientation>Directional</labelOrientation>
-      <moveLabel>false</moveLabel>
-      <hideShortLeads>false</hideShortLeads>
-      <thickness value="1.0" unit="mm"/>
-      <layer>_1</layer>
-      <endingStyle>Round</endingStyle>
-    </diylc.connectivity.CopperTrace>
     <diylc.connectivity.CurvedTrace>
       <id>3ec46ed1-ec81-44a1-a133-98e2bb962604</id>
       <name>Trace37</name>
@@ -3340,10 +3282,10 @@
         <value>77</value>
       </alphaPercent>
       <controlPoints2>
-        <point x="5.9" y="2.9"/>
-        <point x="5.9" y="3.2"/>
-        <point x="5.9" y="3.0"/>
-        <point x="5.9" y="3.8"/>
+        <point x="6.0" y="2.9"/>
+        <point x="6.0" y="3.2"/>
+        <point x="6.0" y="3.0"/>
+        <point x="6.0" y="3.8"/>
       </controlPoints2>
       <color hex="cc00cc"/>
       <pointCount>FOUR</pointCount>
@@ -3355,39 +3297,15 @@
       <endingStyle>Round</endingStyle>
     </diylc.connectivity.CurvedTrace>
     <diylc.connectivity.CopperTrace>
-      <id>af75a5ba-910b-4774-9ffa-0f4cc6f87f97</id>
-      <name>Trace40</name>
-      <alphaPercent>
-        <value>100</value>
-      </alphaPercent>
-      <points>
-        <point x="5.9" y="2.7"/>
-        <point x="5.9" y="2.3"/>
-        <point x="5.9" y="2.5"/>
-      </points>
-      <bodyColor hex="ffffff"/>
-      <borderColor hex="000000"/>
-      <labelColor hex="000000"/>
-      <leadColor hex="ff6633"/>
-      <display>NAME</display>
-      <flipStanding>false</flipStanding>
-      <labelOrientation>Directional</labelOrientation>
-      <moveLabel>false</moveLabel>
-      <hideShortLeads>false</hideShortLeads>
-      <thickness value="1.0" unit="mm"/>
-      <layer>_1</layer>
-      <endingStyle>Round</endingStyle>
-    </diylc.connectivity.CopperTrace>
-    <diylc.connectivity.CopperTrace>
       <id>6ff3a9a1-c1a0-4037-8dd3-1e648be72805</id>
       <name>Trace41</name>
       <alphaPercent>
         <value>100</value>
       </alphaPercent>
       <points>
-        <point x="7.6" y="3.6"/>
+        <point x="7.6" y="3.7"/>
         <point x="7.6" y="3.0"/>
-        <point x="7.6" y="3.3"/>
+        <point x="7.6" y="3.35"/>
       </points>
       <bodyColor hex="ffffff"/>
       <borderColor hex="000000"/>
@@ -3450,6 +3368,78 @@
       <layer>_1</layer>
       <endingStyle>Round</endingStyle>
     </diylc.connectivity.CopperTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>104712dd-c5e4-4f7e-99fe-d52bb5886089</id>
+      <name>Trace40</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="6.0" y="2.8"/>
+        <point x="5.5" y="2.4"/>
+        <point x="5.1" y="2.4"/>
+        <point x="4.8" y="2.9"/>
+      </controlPoints2>
+      <color hex="ff6633"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="1.0" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.CurvedTrace>
+      <id>7a346628-6fc9-4f3e-b751-10582eb6daf3</id>
+      <name>Trace2</name>
+      <alphaPercent>
+        <value>77</value>
+      </alphaPercent>
+      <controlPoints2>
+        <point x="6.0" y="2.5"/>
+        <point x="6.0" y="2.6"/>
+        <point x="6.0" y="2.6"/>
+        <point x="6.0" y="2.7"/>
+      </controlPoints2>
+      <color hex="cc00cc"/>
+      <pointCount>FOUR</pointCount>
+      <style>SOLID</style>
+      <smooth>true</smooth>
+      <lastUpdatePointIndex>-1</lastUpdatePointIndex>
+      <size value="1.0" unit="mm"/>
+      <layer>_1</layer>
+      <endingStyle>Round</endingStyle>
+    </diylc.connectivity.CurvedTrace>
+    <diylc.connectivity.TraceCut>
+      <id>adb45159-8537-4244-ae91-1852350d0d97</id>
+      <name>Cut67</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.8" y="2.6"/>
+    </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>907a578b-f93f-40e3-beac-5baac563f30c</id>
+      <name>Cut141</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="6.8" y="2.6"/>
+    </diylc.connectivity.TraceCut>
     <diylc.passive.Resistor>
       <id>10776f12-9d13-4b4e-97af-b5015cd09fd0</id>
       <name>R1</name>
@@ -4347,23 +4337,6 @@
       <colorCode>_4_BAND</colorCode>
       <shape>Standard</shape>
     </diylc.passive.Resistor>
-    <diylc.semiconductors.MOSFETSymbol>
-      <id>df9e9ec9-0ee0-4d33-ac6e-ed3a2abfd7fd</id>
-      <name>Q4</name>
-      <value>2N7000</value>
-      <controlPoints>
-        <point x="6.0" y="2.7"/>
-        <point x="6.2" y="2.5"/>
-        <point x="6.2" y="2.9"/>
-        <point x="6.15" y="2.7"/>
-      </controlPoints>
-      <color hex="000000"/>
-      <flip>NONE</flip>
-      <display>VALUE</display>
-      <orientation>DEFAULT</orientation>
-      <moveLabel>false</moveLabel>
-      <polarity>NEGATIVE</polarity>
-    </diylc.semiconductors.MOSFETSymbol>
     <diylc.passive.Resistor>
       <id>cc54d447-9b4d-4bf1-a55d-5ce4fa199d20</id>
       <name>R22</name>
@@ -4373,9 +4346,9 @@
       <length value="0.5" unit="in"/>
       <width value="0.125" unit="in"/>
       <points>
-        <point x="6.6" y="2.9"/>
-        <point x="6.6" y="2.4"/>
-        <point x="6.6" y="2.65"/>
+        <point x="6.5" y="2.9"/>
+        <point x="6.5" y="2.4"/>
+        <point x="6.5" y="2.65"/>
       </points>
       <bodyColor hex="e0c68b"/>
       <borderColor hex="a59268"/>
@@ -4391,33 +4364,27 @@
       <colorCode>_4_BAND</colorCode>
       <shape>Standard</shape>
     </diylc.passive.Resistor>
-    <diylc.passive.Resistor>
-      <id>309c3c8d-d17f-40d2-be84-86ab4ed1b0fd</id>
-      <name>R23</name>
+    <diylc.semiconductors.TransistorTO92>
+      <id>862fad39-0337-4521-88ad-10265088e24d</id>
+      <name>Q5</name>
       <alphaPercent>
-        <value>1E+2</value>
+        <value>100</value>
       </alphaPercent>
-      <length value="0.5" unit="in"/>
-      <width value="0.125" unit="in"/>
-      <points>
-        <point x="6.5" y="2.5"/>
-        <point x="6.0" y="2.3"/>
-        <point x="6.25" y="2.4"/>
-      </points>
-      <bodyColor hex="e0c68b"/>
-      <borderColor hex="a59268"/>
+      <value>2N7000</value>
+      <pinout>MOSFET_SGD</pinout>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="6.2" y="2.7"/>
+        <point x="6.2" y="2.8"/>
+        <point x="6.2" y="2.9"/>
+      </controlPoints>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
       <labelColor hex="000000"/>
-      <leadColor hex="cccccc"/>
       <display>VALUE</display>
-      <flipStanding>false</flipStanding>
-      <labelOrientation>Directional</labelOrientation>
-      <moveLabel>false</moveLabel>
-      <hideShortLeads>false</hideShortLeads>
-      <value value="10.0" unit="K"/>
-      <power>HALF</power>
-      <colorCode>_4_BAND</colorCode>
-      <shape>Standard</shape>
-    </diylc.passive.Resistor>
+      <folded>false</folded>
+      <pinSpacing value="2.54" unit="mm"/>
+    </diylc.semiconductors.TransistorTO92>
     <diylc.misc.Label>
       <id>b37bd4cc-4d62-4ff0-8549-2b6d46c0101c</id>
       <name>LAB25</name>

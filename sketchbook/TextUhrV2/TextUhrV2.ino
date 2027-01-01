@@ -1,7 +1,7 @@
 /**
  * @author  phi@freimann.eu + gemini
  * @date    2026_11_22
- * @version 2.2
+ * @version 2.3
  * @license GPL (www.gnu.org/licenses/gpl-3.0.de.html)
  */
 
