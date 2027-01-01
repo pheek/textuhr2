@@ -1,6 +1,6 @@
 /**
  * @author  phi@freimann.eu + gemini
- * @date    2026_11_22
+ * @date    2027_01_01
  * @license GPL (www.gnu.org/licenses/gpl-3.0.de.html)
  * Encapsulates DCF77 reception and DS3231 RTC (Real Time Clock via RTClib)
  * using three states:
@@ -35,7 +35,7 @@
  */
 #define SAVE_RTC_TO_ARDUINO_TIME_EVERY_X_MS 300000UL // five minutes
 
-#define MIN_YEAR 2026
+#define MIN_YEAR 2027
 
 class MyDCFRTC {
 public:
