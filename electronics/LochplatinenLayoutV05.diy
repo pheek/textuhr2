@@ -3440,6 +3440,21 @@
       <holeSpacing value="0.1" unit="in"/>
       <point x="6.8" y="2.6"/>
     </diylc.connectivity.TraceCut>
+    <diylc.connectivity.TraceCut>
+      <id>6f84e801-40e5-4ebc-b6d8-d73f158bdfa3</id>
+      <name>Cut142</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <size value="0.08" unit="in"/>
+      <fillColor hex="ffffff"/>
+      <borderColor hex="ff0000"/>
+      <boardColor hex="f8ebb3"/>
+      <cutBetweenHoles>false</cutBetweenHoles>
+      <orientation>VERTICAL</orientation>
+      <holeSpacing value="0.1" unit="in"/>
+      <point x="5.8" y="3.9"/>
+    </diylc.connectivity.TraceCut>
     <diylc.passive.Resistor>
       <id>10776f12-9d13-4b4e-97af-b5015cd09fd0</id>
       <name>R1</name>
