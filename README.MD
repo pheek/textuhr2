@@ -12,7 +12,7 @@ Text
 ----
 Die Texte sind neu ausgerichtet, um die Lesbarkeit zu verbessern:
 
-![Neue Texte](https://github.com/pheek/textuhr2/blob/master/gehaeuse/texte/texte.png)
+![Neue Texte](https://github.com/pheek/textuhr2/blob/master/gehaeuse/texte/v2.3_AI_enhanced/texte.png)
 
 Elektronik
 ----------
