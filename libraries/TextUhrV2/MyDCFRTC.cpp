@@ -102,7 +102,7 @@ void MyDCFRTC::pushRTC_2_internalArduinoTime() {
 
 void MyDCFRTC::update() {
 	time_t dcfTime = _dcf->getTime();
-
+	
 	// 1. Handle newly received valid DCF77 time
 	if (0 != dcfTime) {
 		handleCorrectDCFSignalAndSetState(dcfTime);
